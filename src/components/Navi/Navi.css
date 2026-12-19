@@ -1,0 +1,24 @@
+.navi {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 16px 28px;
+  margin-bottom: 32px;
+  background: linear-gradient(90deg, #e50914, #8a0a12);
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(229, 9, 20, 0.35);
+}
+
+.navi-name {
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+  color: #fff;
+}
+
+.navi-item {
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: #ffe9ea;
+}

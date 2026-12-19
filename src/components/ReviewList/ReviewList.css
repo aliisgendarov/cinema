@@ -1,0 +1,15 @@
+.review-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 24px;
+  background: rgba(46, 204, 113, 0.06);
+  border: 2px solid #2ecc71;
+  border-radius: 16px;
+}
+
+.review-title {
+  margin-bottom: 6px;
+  color: #2ecc71;
+  font-size: 1.4rem;
+}

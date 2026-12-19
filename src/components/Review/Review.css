@@ -1,0 +1,18 @@
+.review {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 18px;
+  background: #1a1f36;
+  border-left: 4px solid #2ecc71;
+  border-radius: 10px;
+}
+
+.review-icon {
+  font-size: 1.3rem;
+}
+
+.review-text {
+  font-size: 0.95rem;
+  color: #d5d8ec;
+}
